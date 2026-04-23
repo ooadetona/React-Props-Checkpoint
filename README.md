@@ -1,0 +1,1 @@
+In this checkpoint, you are going to build FIFA player cards.
